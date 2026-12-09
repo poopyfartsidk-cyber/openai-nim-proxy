@@ -34,7 +34,7 @@ const MODEL_MAPPING = {
   'gpt-4': 'nvidia/nemotron-3-ultra-550b-a55b',
   'gpt-4-turbo': 'nvidia/ising-calibration-1.5-31b',
   'gpt-4o': 'poolside/laguna-xs-2.1',
-  'claude-3-opus': 'moonshotai/kimi-k3.1-pro',
+  'claude-3-opus': 'nvidia/nemotron-3.5-lightning-30b-a3b',
   'claude-3-sonnet': 'mistralai/mistral-large-3-675b-instruct-2512',
   'gemini-pro': 'qwen/qwen3.5-397b-a17b',
   

@@ -32,7 +32,7 @@ const MAX_MESSAGES_TO_KEEP = 20; // How many recent messages to keep (adjust as 
 const MODEL_MAPPING = {
   'gpt-3.5-turbo': 'meta/muse-glimmer-30b',
   'gpt-4': 'nvidia/nemotron-3-ultra-550b-a55b',
-  'gpt-4-turbo': 'nvidia/ising-calibration-1.5-31b',
+  'gpt-4-turbo': 'nvidia/nemotron-3.5-lightning-30b-a3b',
   'gpt-4o': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'claude-3-opus': 'nvidia/Nemotron 3.5 Bolt E4B',
   'claude-3-sonnet': 'mistralai/mistral-large-3-675b-instruct-2512',
